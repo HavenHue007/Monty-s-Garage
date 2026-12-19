@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://MontyGarages.com/sitemap.xml
+Sitemap: https://www.MontyGarages.com/sitemap.xml
